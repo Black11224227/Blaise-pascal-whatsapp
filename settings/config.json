@@ -1,0 +1,29 @@
+{
+  "app_name": "Blaise Pascal WhatsApp",
+  "admin_password": "admin123",
+  "theme_color": "#075E54",
+  "my_number": "+224 622 11 11 11",
+  "my_name": "Black",
+  "my_pseudo": "@black11224227",
+  "my_city": "Conakry",
+  "server_ip": "blaise-pascal-whatsapp.onrender.com",
+  "server_port": 443,
+  "contacts": [
+    {
+      "name": "Amadou",
+      "number": "+224 622 22 22 22"
+    },
+    {
+      "name": "Fatou",
+      "number": "+224 622 33 33 33"
+    },
+    {
+      "name": "Maman",
+      "number": "+224 622 44 44 44"
+    },
+    {
+      "name": "Blaise Pascal",
+      "number": "+33 123 45 67 89"
+    }
+  ]
+}
